@@ -21,7 +21,7 @@ jobs:
         uses: astral-sh/setup-uv@v10.4.2
         with:
           # Install a specific version of uv.
-          version: "0.13.x"
+          version: "0.14.x"
 
       - name: Install Task
         uses: arduino/setup-task@v3.0.0
